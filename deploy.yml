@@ -10,6 +10,9 @@ jobs:
   deploy:
     name: Upload files via FTP
     runs-on: ubuntu-latest
+    environment:
+      name: InfinityFree
+      url: https://lostandfound.kesug.com
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,4 +29,5 @@ jobs:
             **/.git*/**
             .github/**
             uploads/**
+            koneksi.php
             README.md
