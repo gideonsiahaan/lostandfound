@@ -4,11 +4,11 @@ ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 
-$host = "sql213.infinityfree.com";
-$user = "if0_42987164";
-$pass = "Qs3Cwu8SaF84Fl";
-$db = "if0_42987164_lost_and_found";
-$port = "3306";
+$host = "YOUR_DB_HOST";
+$user = "YOUR_DB_USERNAME";
+$pass = "YOUR_DB_PASSWORD";
+$db   = "YOUR_DB_NAME";
+$port = "YOUR_PORT";
 
 $conn = mysqli_connect($host, $user, $pass, $db, $port);
 
